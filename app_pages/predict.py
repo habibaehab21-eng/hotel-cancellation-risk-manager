@@ -102,7 +102,7 @@ with left:
     top = drivers.head(8)
     chart = pd.DataFrame({"raises risk": top.clip(lower=0), "lowers risk": top.clip(upper=0)})
     st.bar_chart(chart, horizontal=True, sort=False, stack=True, color=["#d62728", "#1f77b4"],
-                 y_label="", x_label="impact on log-odds",
+                 x_label="", y_label="impact on log-odds",
                  alt="Top factors pushing this booking's cancellation risk up or down")
 
     def label(name):

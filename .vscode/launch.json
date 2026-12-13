@@ -8,6 +8,7 @@
       "module": "streamlit",
       "args": ["run", "streamlit_app.py"],
       "cwd": "${workspaceFolder}",
+      "console": "internalConsole",
       "justMyCode": true
     },
     {
@@ -15,14 +16,16 @@
       "type": "debugpy",
       "request": "launch",
       "module": "src.eda",
-      "cwd": "${workspaceFolder}"
+      "cwd": "${workspaceFolder}",
+      "console": "internalConsole"
     },
     {
       "name": "Train models - full (~25 min)",
       "type": "debugpy",
       "request": "launch",
       "module": "src.train",
-      "cwd": "${workspaceFolder}"
+      "cwd": "${workspaceFolder}",
+      "console": "internalConsole"
     },
     {
       "name": "Train models - quick check (~3 min)",
@@ -30,6 +33,7 @@
       "request": "launch",
       "module": "src.train",
       "cwd": "${workspaceFolder}",
+      "console": "internalConsole",
       "env": { "SMOKE": "1" }
     }
   ]

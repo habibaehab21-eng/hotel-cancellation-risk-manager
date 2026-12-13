@@ -1,5 +1,7 @@
 # Hotel Cancellation Risk Manager
 
+**Live app:** https://hotel-cancellation-risk-manager.streamlit.app
+
 Predict, at booking time, the probability that a hotel reservation will be cancelled, explain why, and turn the
 scores into actions: who to contact, how much revenue is at risk, and how many rooms can be safely overbooked.
 
